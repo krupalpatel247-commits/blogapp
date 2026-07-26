@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Field Notes — A Naturalist's Journal</title>
+<meta name="description" content="Field Notes is a journal of trail craft, wildlife observation, and backcountry reflection.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="index.html" class="nav-brand">Field Notes <span>Est. 2021</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">A field journal</span>
+        <h1>Notes from the trail, the treeline, and everywhere in between.</h1>
+        <p class="hero-lede">Field Notes is a slow, observational blog about reading landscapes, tracking wildlife, and the small skills that make time outdoors sharper — written after the boots come off, not while they're still on.</p>
+        <a class="btn btn-primary" href="blog.html">Read the latest entries</a>
+      </div>
+      <div class="hero-meta">
+        <strong>What you'll find here</strong>
+        Trail Notes — route craft &amp; landscape reading<br>
+        Wildlife — tracking &amp; observation<br>
+        Skills — small, practical field techniques<br>
+        Gear — kit that's earned its place<br>
+        Reflections — what the quiet parts teach you
+      </div>
+    </div>
+  </section>
+
+  <svg class="contour-divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 20 Q 100 5, 200 20 T 400 20 T 600 20 T 800 20 T 1000 20 T 1200 20" fill="none" stroke="#5C7A5A" stroke-width="1"/>
+    <path d="M0 28 Q 100 13, 200 28 T 400 28 T 600 28 T 800 28 T 1000 28 T 1200 28" fill="none" stroke="#DAD2C0" stroke-width="1"/>
+  </svg>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Latest entry</span>
+          <h2 style="margin-top:6px;">Fresh from the field</h2>
+        </div>
+      </div>
+      <div data-featured></div>
+
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Recent entries</span>
+          <h2 style="margin-top:6px;">More from the journal</h2>
+        </div>
+        <a class="btn btn-outline" href="blog.html">View all posts</a>
+      </div>
+      <div class="post-grid" data-recent></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Browse by category</span>
+          <h2 style="margin-top:6px;">Find what you're after</h2>
+        </div>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="blog.html#category=Trail%20Notes">
+          <span class="count">18 entries</span>
+          <h4>Trail Notes</h4>
+          <p>Route craft and landscape reading for the way there.</p>
+        </a>
+        <a class="category-card" href="blog.html#category=Wildlife">
+          <span class="count">14 entries</span>
+          <h4>Wildlife</h4>
+          <p>Tracking, tracks, and the patience it takes to see anything.</p>
+        </a>
+        <a class="category-card" href="blog.html#category=Skills">
+          <span class="count">11 entries</span>
+          <h4>Skills</h4>
+          <p>Small, practical techniques worth carrying with you.</p>
+        </a>
+        <a class="category-card" href="blog.html#category=Reflections">
+          <span class="count">9 entries</span>
+          <h4>Reflections</h4>
+          <p>What the quiet, unhurried parts of a trip teach you.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <span class="footer-note">© <span data-year></span> Field Notes. Written outdoors, edited indoors.</span>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/posts-data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
